@@ -1,0 +1,11 @@
+{
+    "version":  3,
+    "channel":  "editor",
+    "engine":  "4.7.2",
+    "pck":  "https://github.com/mihaps/labratstest-builds/releases/download/editor-v3/labratstest.pck",
+    "size":  417704,
+    "sha256":  "898b2bb9d379d9e05069ff491703967312bdde2b7516b4d1b1cbf5f901ee0fa8",
+    "zip":  "https://github.com/mihaps/labratstest-builds/releases/download/editor-v3/labratstest_editor_v3.zip",
+    "page":  "https://github.com/mihaps/labratstest-builds/releases/tag/editor-v3",
+    "notes":  "First self-updating build: portal gun, electricity, static fur, fans, sticky gel, glue traps, gas ampules, rat faces, puzzle maker tabs."
+}
